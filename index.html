@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dino Jump</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-wrapper">
+        <div id="main-menu" class="menu-screen">
+            <h1>DINO🦖JUMP</h1>
+            <button id="btn-play" class="menu-btn">Play Now</button>
+            <button id="btn-store" class="menu-btn">My Store</button>
+            <button id="btn-mute" class="menu-btn">Sound: ON</button>
+        </div>
+
+        <div id="store-menu" class="menu-screen hidden">
+            <h2>Select Theme</h2>
+            <h3 id="store-coins">My Coins: 0</h3>
+            <div class="theme-grid">
+                <div class="theme-icon" data-theme="default" data-price="0" style="background: #87CEEB;" title="Classic">🦖</div>
+                
+                <div class="theme-icon locked" data-theme="ocean" data-price="950" style="background: linear-gradient(#002147, #000510);" title="Abyssal Trench">
+                    🌊 <span class="price-tag">950 🪙</span>
+                </div>
+                <div class="theme-icon locked" data-theme="desert" data-price="1850" style="background: #ffcc66;" title="Scorched Desert">
+                    🌵 <span class="price-tag">1850 🪙</span>
+                </div>
+                <div class="theme-icon locked" data-theme="icecream" data-price="3000" style="background: #f5fffa;" title="Gelato Peaks">
+                    🍦 <span class="price-tag">3000 🪙</span>
+                </div>
+                <div class="theme-icon locked" data-theme="cloud" data-price="3700" style="background: #add8e6;" title="Stratus Jump">
+                    ☁️ <span class="price-tag">3700 🪙</span>
+                </div>
+            </div>
+            <button id="btn-back" class="menu-btn">Back to Menu</button>
+            <button id="btn-play-store" class="menu-btn">Play Now</button>
+            <button id="btn-delete-progress" class="menu-btn" style="background-color: #e74c3c;">Delete Progress</button>
+        </div>
+
+        <div id="game-container" class="hidden">
+            <canvas id="gameCanvas"></canvas>
+            
+            <div id="mobile-controls">
+                <button id="btn-left" class="control-btn">◀</button>
+                <button id="btn-right" class="control-btn">▶</button>
+            </div>
+
+            <div id="instructions">Use Left / Right Arrow Keys to move</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
